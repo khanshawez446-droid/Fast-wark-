@@ -29,14 +29,12 @@ class HomeScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
+        backgroundColor: Colors.green,
+        foregroundColor: Colors.white,
         title: const Text(
           'FAST WARK',
-          style: TextStyle(
-            color: Colors.white,
-            fontWeight: FontWeight.bold,
-          ),
+          style: TextStyle(fontWeight: FontWeight.bold),
         ),
-        backgroundColor: Colors.green,
       ),
       body: Center(
         child: Padding(
@@ -53,17 +51,27 @@ class HomeScreen extends StatelessWidget {
               const Text(
                 'FAST WARK',
                 style: TextStyle(
-                  fontSize: 30,
+                  fontSize: 32,
                   fontWeight: FontWeight.bold,
                 ),
               ),
+              const SizedBox(height: 10),
               const Text('Fast and Easy Delivery'),
               const SizedBox(height: 40),
               SizedBox(
                 width: double.infinity,
                 height: 55,
                 child: ElevatedButton.icon(
-                  onPressed: () {},
+                  onPressed: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (_) => const LoginScreen(
+                          title: 'Customer Login',
+                        ),
+                      ),
+                    );
+                  },
                   icon: const Icon(Icons.shopping_bag),
                   label: const Text('Customer Login'),
                 ),
@@ -73,7 +81,16 @@ class HomeScreen extends StatelessWidget {
                 width: double.infinity,
                 height: 55,
                 child: ElevatedButton.icon(
-                  onPressed: () {},
+                  onPressed: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (_) => const LoginScreen(
+                          title: 'Delivery Partner Login',
+                        ),
+                      ),
+                    );
+                  },
                   icon: const Icon(Icons.delivery_dining),
                   label: const Text('Delivery Partner Login'),
                 ),
@@ -83,9 +100,31 @@ class HomeScreen extends StatelessWidget {
                 'UPI Payment  |  Cash on Delivery',
                 style: TextStyle(fontWeight: FontWeight.bold),
               ),
-              const SizedBox(height: 10),
+              const SizedBox(height: 15),
               const Text('Launching in Bengaluru'),
             ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class LoginScreen extends StatelessWidget {
+  final String title;
+
+  const LoginScreen({super.key, required this.title});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: Text(title)),
+      body: const Center(
+        child: Text(
+          'Welcome to FAST WARK',
+          style: TextStyle(
+            fontSize: 24,
+            fontWeight: FontWeight.bold,
           ),
         ),
       ),
