@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "959701374779",
+    "project_id": "fast-wark-f589f",
+    "storage_bucket": "fast-wark-f589f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:959701374779:android:c0e0fd49b5a7f20e8d891e",
+        "android_client_info": {
+          "package_name": "com.fastwark.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD1wX1a9oMYIu8g_14ORhV-8LiPYnVkpvo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
